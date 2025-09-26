@@ -1,0 +1,11 @@
+* {
+  font-family: "Plus Jakarta Sans", Helvetica, Arial, sans-serif !important;
+
+}
+  .custom-logo img {
+  width: 50px !important;
+  height: 50px !important;
+  object-fit: contain;
+}
+
+
